@@ -12,4 +12,4 @@ dependencies:
   repository: oci://ghcr.io/k0rdent/catalog/charts
   version: 2.0.1
 digest: sha256:c0b0d0612dba6b777127430ba42abf4602662051af8a1c321cf31c940e5f689f
-generated: "2026-12-09T10:10:27.720469+02:00"
+generated: "2026-12-15T18:32:59.811195889+02:00"
